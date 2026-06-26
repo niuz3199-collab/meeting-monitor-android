@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用启动图标（自适应图标） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 背景圆 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,0h108v108H0z" />
+    <!-- 麦克风图标（居中放大） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,62c4.97,0 9,-4.03 9,-9V35c0,-4.97 -4.03,-9 -9,-9s-9,4.03 -9,9v18C45,57.97 49.03,62 54,62z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,53c0,8.28 -6.72,15 -15,15s-15,-6.72 -15,-15h-6c0,10.59 7.83,19.29 18,20.76V82h6v-8.24c10.17,-1.47 18,-10.17 18,-20.76H69z" />
+    <!-- 声波指示 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,53c0,-7.5 -4.5,-14 -11,-17v4c4.5,3 7,8 7,13s-2.5,10 -7,13v4C73.5,67 78,60.5 78,53z"
+        android:fillAlpha="0.6" />
+</vector>

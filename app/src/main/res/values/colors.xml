@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_normal">#4CAF50</color>
+    <color name="green_dark">#388E3C</color>
+    <color name="red_urgent">#D32F2F</color>
+    <color name="red_bg">#FF0000</color>
+    <color name="yellow_flash">#FFFF00</color>
+    <color name="orange_dismissed">#FF9800</color>
+    <color name="bg_light">#F5F5F5</color>
+    <color name="bg_white">#FFFFFF</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="log_bg">#1E1E1E</color>
+    <color name="log_text">#CCCCCC</color>
+    <color name="white">#FFFFFF</color>
+</resources>

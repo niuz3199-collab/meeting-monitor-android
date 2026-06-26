@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f5f5f5">
+
+    <!-- 顶部状态栏 -->
+    <TextView
+        android:id="@+id/statusBanner"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#4CAF50"
+        android:gravity="center"
+        android:text="✓ 未运行"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 状态文字 -->
+            <TextView
+                android:id="@+id/statusLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="首次使用请先点击底部「设置」配置API Key"
+                android:textSize="14sp"
+                android:textColor="#D32F2F"
+                android:textStyle="bold"
+                android:paddingBottom="8dp" />
+
+            <!-- 实时转写内容 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="实时转写内容:"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:paddingBottom="4dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/transcriptRecycler"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:background="#FFFFFF"
+                android:padding="8dp"
+                android:scrollbars="vertical"
+                android:overScrollMode="always" />
+
+            <!-- 紧急原因 -->
+            <TextView
+                android:id="@+id/urgentReasonText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="#D32F2F"
+                android:textStyle="bold"
+                android:paddingTop="6dp"
+                android:paddingBottom="8dp" />
+
+            <!-- 报警日志 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="报警日志:"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:paddingBottom="4dp" />
+
+            <ScrollView
+                android:id="@+id/alertLogScrollView"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:background="#1E1E1E"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/alertLogText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#CCCCCC"
+                    android:textSize="12sp"
+                    android:fontFamily="monospace" />
+
+            </ScrollView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 底部控制按钮 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/settingsButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="⚙ 设置"
+                android:textSize="14sp"
+                android:backgroundTint="#FF9800"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/fileManagerButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="📂 文件管理"
+                android:textSize="14sp"
+                android:backgroundTint="#2196F3"
+                android:layout_marginStart="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="▶ 开始监控"
+                android:textSize="15sp"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/stopButton"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="■ 停止"
+                android:textSize="15sp"
+                android:enabled="false" />
+
+            <ProgressBar
+                android:id="@+id/stopProgressBar"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:visibility="gone"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
